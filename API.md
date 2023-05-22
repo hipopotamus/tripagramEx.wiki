@@ -1,4 +1,9 @@
-# API 개요
+## API 문서 경로
+tripagramEx/src/main/resources/static/docs/index.html
+
+<br/>
+
+## API 개요
 
 ### Account
 |Name           |HTTP Method|url                           |구현 |비고    |
