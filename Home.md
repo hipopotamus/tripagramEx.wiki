@@ -1,8 +1,4 @@
 # API 명세
-### 목차
-[1. Account](#account)
-
---------
 
 ### Account
 
