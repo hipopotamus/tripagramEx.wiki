@@ -1,5 +1,6 @@
 ## API 문서 경로
-[tripagramEx/src/main/resources/static/docs/index.html](https://github.com/hipopotamus/tripagramEx/blob/develope/tripagramEx/src/main/resources/static/docs/index.html)
+[tripagramEx/src/main/resources/static/docs/index.html](https://github.com/hipopotamus/tripagramEx/blob/develope/tripagramEx/src/main/resources/static/docs/index.html)   
+(index.html 파일 다운로드하여 확인 가능)
 
 <br/>
 
